@@ -1,0 +1,42 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+config.php
+secrets.php
+credentials.php
+*.pem
+*.key
+*.p12
+
+# Dependencies
+vendor/
+node_modules/
+
+# Logs and temporary files
+*.log
+error_log
+logs/
+tmp/
+temp/
+cache/
+.cache/
+
+# Backups and archives
+*.zip
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.bak
+*.old
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Testing and coverage
+coverage/
+.phpunit.result.cache
